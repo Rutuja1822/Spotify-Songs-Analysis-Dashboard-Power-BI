@@ -12,7 +12,6 @@ The dashboard highlights approximately **28K songs** and **11K artists** in its 
 
 > Add the dashboard screenshot to this repository with the filename `dashboard_screenshot.webp` to display it below.
 
-![Spotify Songs Analysis Dashboard](dashboard_screenshot.webp)
 
 ## Tools & Technologies
 
